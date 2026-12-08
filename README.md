@@ -1,6 +1,6 @@
 # EducationProject
 
-##My project plan
+##My Awesome Project
 
 - Initialize the project repository
 - Add the main feature

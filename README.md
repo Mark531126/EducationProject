@@ -1,6 +1,7 @@
 # EducationProject
 
 ##My Awesome Project
+##My Super Project
 
 - Initialize the project repository
 - Add the main feature
